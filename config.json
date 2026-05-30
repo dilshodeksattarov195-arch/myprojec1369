@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "tokenverify",
+        "uuid": 4773703,
+        "checksum": "wy4tx"
+    },
+    "settings": {
+        "retries": 4,
+        "enabled": false,
+        "mode": "debug"
+    }
+}
